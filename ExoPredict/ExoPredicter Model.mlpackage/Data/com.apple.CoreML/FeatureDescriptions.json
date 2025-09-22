@@ -1,69 +1,69 @@
 {
   "Inputs" : {
     "koi_model_snr" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 14: koi_model_snr"
     },
     "koi_slogg" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 17: koi_slogg"
     },
     "koi_fpflag_nt" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 2: koi_fpflag_nt"
     },
     "koi_kepmag" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 19: koi_kepmag"
     },
     "koi_period" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 6: koi_period"
     },
     "koi_fpflag_ss" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 3: koi_fpflag_ss"
     },
     "koi_prad" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 11: koi_prad"
     },
     "koi_fpflag_co" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 4: koi_fpflag_co"
     },
     "koi_score" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 1: koi_score"
     },
     "koi_time0bk" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 7: koi_time0bk"
     },
     "koi_impact" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 8: koi_impact"
     },
     "koi_fpflag_ec" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 5: koi_fpflag_ec"
     },
     "koi_insol" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 13: koi_insol"
     },
     "koi_steff" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 16: koi_steff"
     },
     "koi_tce_plnt_num" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 15: koi_tce_plnt_num"
     },
     "koi_srad" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 18: koi_srad"
     },
     "koi_teq" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 12: koi_teq"
     },
     "koi_duration" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 9: koi_duration"
     },
     "koi_depth" : {
-      "MLFeatureShortDescription" : ""
+      "MLFeatureShortDescription" : "Feature 10: koi_depth"
     }
   },
   "Outputs" : {
-    "koi_disposition" : {
+    "target" : {
       "MLFeatureShortDescription" : ""
     },
-    "koi_dispositionProbability" : {
-      "MLFeatureShortDescription" : ""
+    "classProbability" : {
+      "MLFeatureShortDescription" : "Class probabilities for each disposition"
     }
   },
   "TrainingInputs" : {

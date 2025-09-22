@@ -1,12 +1,22 @@
 {
+  "MLModelVersionStringKey" : "1.0",
+  "MLModelDescriptionKey" : "XGBoost classifier for exoplanet detection",
   "MLModelCreatorDefinedKey" : {
-    "com.apple.coreml.model.preview.type" : "tabularClassifier",
-    "com.apple.createml.training.started" : "2025-09-17T09:41:00Z",
-    "com.apple.createml.version" : "26.0.0",
-    "com.apple.createml.training.finished" : "2025-09-17T09:41:08Z",
-    "com.apple.createml.app.tag" : "175.6",
-    "com.apple.createml.model.created" : "2025-09-17T09:41:08Z",
-    "com.apple.createml.app.version" : "6.2"
+    "feature_names" : "koi_score,koi_fpflag_nt,koi_fpflag_ss,koi_fpflag_co,koi_fpflag_ec,koi_period,koi_time0bk,koi_impact,koi_duration,koi_depth,koi_prad,koi_teq,koi_insol,koi_model_snr,koi_tce_plnt_num,koi_steff,koi_slogg,koi_srad,koi_kepmag",
+    "class_names" : "CANDIDATE,CONFIRMED,FALSE POSITIVE",
+    "com.github.apple.coremltools.version" : "8.3.0",
+    "training_samples" : "7651",
+    "classes" : "3",
+    "preprocessing" : "Median imputation + Standard scaling",
+    "cv_accuracy" : "0.9223856209150326",
+    "imputer_medians" : "{'koi_score': 0.334, 'koi_fpflag_nt': 0.0, 'koi_fpflag_ss': 0.0, 'koi_fpflag_co': 0.0, 'koi_fpflag_ec': 0.0, 'koi_period': 9.75283067, 'koi_time0bk': 137.22459500000002, 'koi_impact': 0.537, 'koi_duration': 3.7926, 'koi_depth': 421.1, 'koi_prad': 2.39, 'koi_teq': 878.0, 'koi_insol': 141.6, 'koi_model_snr': 23.0, 'koi_tce_plnt_num': 1.0, 'koi_steff': 5767.0, 'koi_slogg': 4.438, 'koi_srad': 1.0, 'koi_kepmag': 14.52}",
+    "best_params" : "{'colsample_bytree': np.float64(0.7801997007878172), 'gamma': np.float64(0.06632480579933264), 'learning_rate': np.float64(0.28323850914860726), 'max_depth': 4, 'min_child_weight': 2, 'n_estimators': 876, 'reg_alpha': np.float64(0.15966252220214194), 'reg_lambda': np.float64(3.3089382562214897), 'subsample': np.float64(0.6964101864104046)}",
+    "scaler_params" : "{'koi_score': {'mean': 0.4576474278544543, 'scale': 0.4408979930418981}, 'koi_fpflag_nt': {'mean': 0.20859473023839398, 'scale': 4.767041164402609}, 'koi_fpflag_ss': {'mean': 0.2327478042659975, 'scale': 0.4225828485342897}, 'koi_fpflag_co': {'mean': 0.19751150146382268, 'scale': 0.3981214742428861}, 'koi_fpflag_ec': {'mean': 0.12003345880384776, 'scale': 0.32500065780153853}, 'koi_period': {'mean': 75.67135842482394, 'scale': 1334.674264645024}, 'koi_time0bk': {'mean': 166.1832507977938, 'scale': 67.91540872367152}, 'koi_impact': {'mean': 0.727586417816813, 'scale': 3.284704737835035}, 'koi_duration': {'mean': 5.621606391677123, 'scale': 6.471215399585386}, 'koi_depth': {'mean': 22904.322553324968, 'scale': 80785.97346808726}, 'koi_prad': {'mean': 99.07725010455877, 'scale': 3018.5655700992293}, 'koi_teq': {'mean': 1077.5145336679213, 'scale': 840.8313618219781}, 'koi_insol': {'mean': 7490.516614387287, 'scale': 156507.66644870778}, 'koi_model_snr': {'mean': 250.90369092429944, 'scale': 781.8273457318156}, 'koi_tce_plnt_num': {'mean': 1.2348389795064827, 'scale': 0.6539900738790885}, 'koi_steff': {'mean': 5709.107277289837, 'scale': 781.6314768305473}, 'koi_slogg': {'mean': 4.315008887494772, 'scale': 0.4249969195947808}, 'koi_srad': {'mean': 1.7010534295273942, 'scale': 6.011068243640633}, 'koi_kepmag': {'mean': 14.264632685069007, 'scale': 1.3853057184483613}}",
+    "test_accuracy" : "0.9262937794040773",
+    "com.github.apple.coremltools.source" : "xgboost==3.0.5",
+    "features" : "19",
+    "model_type" : "XGBoost Classifier"
   },
-  "MLModelAuthorKey" : "Adon Omeri"
+  "MLModelAuthorKey" : "Exoplanet Classification Model",
+  "MLModelLicenseKey" : "MIT"
 }

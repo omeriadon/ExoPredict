@@ -1,24 +1,24 @@
 {
     "fileFormatVersion": "1.0.0",
     "itemInfoEntries": {
-        "0F3ECE45-3768-48BF-92DB-6A6234B6EB74": {
+        "04C5859A-D956-4CF8-91C6-6797A7A7E7D1": {
             "author": "com.apple.CoreML",
-            "description": "CoreML Model Specification",
-            "name": "ExoPredicter Model.mlmodel",
-            "path": "com.apple.CoreML/ExoPredicter Model.mlmodel"
+            "description": "External FeatureDescription Overlay",
+            "name": "FeatureDescriptions.json",
+            "path": "com.apple.CoreML/FeatureDescriptions.json"
         },
-        "A01BA738-46AC-403E-8E20-05159EED4476": {
+        "5F4B8A38-8E4F-4147-ABD0-85297DCA857B": {
             "author": "com.apple.CoreML",
             "description": "External Metadata Overlay",
             "name": "Metadata.json",
             "path": "com.apple.CoreML/Metadata.json"
         },
-        "FA0A8166-FDCA-4353-86EF-8C22BDC36F55": {
+        "B1A0C1A4-30E9-42CB-93A3-42271DA20267": {
             "author": "com.apple.CoreML",
-            "description": "External FeatureDescription Overlay",
-            "name": "FeatureDescriptions.json",
-            "path": "com.apple.CoreML/FeatureDescriptions.json"
+            "description": "CoreML Model Specification",
+            "name": "ExoPredicter Model.mlmodel",
+            "path": "com.apple.CoreML/ExoPredicter Model.mlmodel"
         }
     },
-    "rootModelIdentifier": "0F3ECE45-3768-48BF-92DB-6A6234B6EB74"
+    "rootModelIdentifier": "B1A0C1A4-30E9-42CB-93A3-42271DA20267"
 }

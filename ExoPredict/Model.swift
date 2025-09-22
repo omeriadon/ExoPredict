@@ -42,10 +42,10 @@ class Model {
 		do {
 			let input = ExoPredicter_ModelInput(
 				koi_score: koi_score,
-				koi_fpflag_nt: Int64(koi_fpflag_nt),
-				koi_fpflag_ss: Int64(koi_fpflag_ss),
-				koi_fpflag_co: Int64(koi_fpflag_co),
-				koi_fpflag_ec: Int64(koi_fpflag_ec),
+				koi_fpflag_nt: Double(koi_fpflag_nt),
+				koi_fpflag_ss: Double(koi_fpflag_ss),
+				koi_fpflag_co: Double(koi_fpflag_co),
+				koi_fpflag_ec: Double(koi_fpflag_ec),
 				koi_period: koi_period,
 				koi_time0bk: koi_time0bk,
 				koi_impact: koi_impact,
@@ -55,14 +55,14 @@ class Model {
 				koi_teq: koi_teq,
 				koi_insol: koi_insol,
 				koi_model_snr: koi_model_snr,
-				koi_tce_plnt_num: Int64(koi_tce_plnt_num),
+				koi_tce_plnt_num: Double(koi_tce_plnt_num),
 				koi_steff: koi_steff,
 				koi_slogg: koi_slogg,
 				koi_srad: koi_srad,
 				koi_kepmag: koi_kepmag
 			)
 			let output = try model.prediction(input: input)
-			return output.koi_disposition
+			return output.target
 		} catch {
 			print("Prediction failed: \(error)")
 			return nil
