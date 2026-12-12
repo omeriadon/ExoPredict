@@ -5,16 +5,16 @@
 //  Created by Adon Omeri on 17/9/2025.
 //
 
-import SwiftUI
 import Combine
 import CoreML
+import SwiftUI
 
 final class ModelWrapper: ObservableObject {
 	@Published var predictionResult: String? = nil
 	@Published var isLoading: Bool = false
 	@Published var loadError: String? = nil
 
-	private var model: ExoPredicter_Model? = nil
+	private var model: ExoPredicter_Model?
 
 	init() {}
 
@@ -60,7 +60,7 @@ final class ModelWrapper: ObservableObject {
 		koi_srad: Double,
 		koi_kepmag: Double
 	) {
-		guard let model = self.model else {
+		guard let model else {
 			print("[ModelWrapper] predict() called before model is loaded")
 			return
 		}
@@ -97,5 +97,3 @@ final class ModelWrapper: ObservableObject {
 		}
 	}
 }
-
-

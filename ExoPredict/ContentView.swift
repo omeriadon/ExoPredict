@@ -142,7 +142,6 @@ struct ContentView: View {
 		}
 	}
 
-	@ViewBuilder
 	private func propertySlider(title: String, value: Binding<Double>, range: ClosedRange<Double>) -> some View {
 		HStack {
 			Text(title)
